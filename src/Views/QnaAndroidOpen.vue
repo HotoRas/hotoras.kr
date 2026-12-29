@@ -42,7 +42,7 @@ import QnaComponent from '../components/QnaComponent.vue';
                 <li>vivo V-Appstore</li>
                 <li>Xiaomi GetApps</li>
             </ul>
-            원스토어는 이에 등록되어 있지 않습니다. 즉, <b>서비스 이용에 영향이 있습니다</b>.
+            원스토어는 이에 등록되어 있지 않습니다. 즉, <b class="accent">서비스 이용에 영향이 있습니다</b>.
         </QnaComponent>
         <QnaComponent title="피할 방법이 있나요?" tag="android">
             해당 이용 계약 변경에 대해 피할 방법은 없는 것으로 알려져 있습니다.
@@ -54,11 +54,10 @@ import QnaComponent from '../components/QnaComponent.vue';
                     <ol>
                         <li>시스템 설정 내 기기 정보로 들어갑니다.</li>
                         <li>소프트웨어 정보 내 빌드 번호를 7번 탭해 개발자 모드를 켭니다.</li>
-                        <li>개발자 모드 내 미인증 앱 설치 허용 버튼을 탭해 들어갑니다.</li>
-                        <li>설정 변경에 대한 Play Protect 약관 동의를 진행하고 재부팅합니다.</li>
-                        <li>24시간 경과 후 같은 메뉴에서 Play Protect 약관 동의를 진행합니다.</li>
-                        <li>허용 기간을 선택합니다. 7일과 무기한 중 선택할 수 있습니다.</li>
-                        <li>"이 작업이 유발하는 위험을 이해했습니다"와 같은 경고 문구에 동의합니다.</li>
+                        <li>개발자 모드 내 앱 > "인증되지 않은 개발자의 앱"을 탭해 들어갑니다.</li>
+                        <li>설정 변경에 대한 <b class="accent">경고문에 동의</b>하고 재부팅합니다.</li>
+                        <li>24시간 경과 후 같은 메뉴에서 허용 기간을 선택합니다. 7일과 무기한 중 선택할 수 있습니다.</li>
+                        <li>"이 작업이 유발하는 위험을 이해했습니다"와 같은 <b class="accent">경고 문구에 동의</b>합니다.</li>
                     </ol>
                 </li>
                 <li>ADB, Android SDK를 통해 설치할 때: 별도의 절차 없이 여전히 사이드로드할 수 있습니다.</li>
@@ -83,6 +82,14 @@ import QnaComponent from '../components/QnaComponent.vue';
         border-radius: 6px;
         padding: 0.1rem 0.3rem;
         background-color: #88888844;
+    }
+
+    & del {
+        color: gray;
+    }
+
+    & .accent {
+        color: var(--base-dark);
     }
 }
 </style>

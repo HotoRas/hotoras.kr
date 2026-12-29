@@ -99,4 +99,8 @@ code {
     font-family: var(--font-monospace);
     font-weight: 400;
 }
+
+a {
+    color: var(--base-dark);
+}
 </style>

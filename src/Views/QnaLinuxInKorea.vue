@@ -128,10 +128,6 @@ import QnaComponent from '../components/QnaComponent.vue';
         background-color: #88888844;
     }
 
-    & a {
-        color: var(--base-dark);
-    }
-
     & del {
         color: gray;
     }
