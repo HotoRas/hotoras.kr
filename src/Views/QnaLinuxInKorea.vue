@@ -9,6 +9,35 @@ import QnaComponent from '../components/QnaComponent.vue';
         <a href="https://serafuku.moe/notes/atiby52wj2">질문하기</a>
     </span>
     <div class="content qna-linux-in-korea">
+        <QnaComponent title="(광고) 리눅스 챌린지 모집 중" tag="advertisement, linux-challenge">
+            리눅스 챌린지를 모집하고 있습니다! 주인장을 괴롭혀보세요.<ul>
+                <li>DE를 바꿔서 깔아보라고 한다던지,</li>
+                <li>배포판을 다른 걸 설치해 보라던지,</li>
+                <li><a href="https://github.com/HotoRas/mingw32-practice"
+                        title="git:github.com/HotoRas/mingw32-practice.git" target=_blank>굳이 MinGW를 통해 윈도우 GUI를 짜서
+                        컴파일해보라던지...</a>
+                </li>
+            </ul>
+            무리가 되는 것만 제외하고, 왠만하면 받아보려 노력할게요.
+        </QnaComponent>
+        <QnaComponent title="리눅스를 쓰면 장점이 있다면요?" tag="faq">
+            원래는 장점만 질문이 들어왔는데, 단점도 같이 얘기할게요.<ul>
+                <li>장점: <ul>
+                        <li>컴퓨터에 대한 *거의* 모든 통제권을 쥘 수 있습니다.</li>
+                        <li>쓸데없이 많은 권한을 줄 필요가 없습니다.</li>
+                        <li>대부분의 게임에서 프레임이 훨씬 안정적입니다.</li>
+                        <li>보안 업데이트가 신속하게 뜨는데 시기의 결정은 사용자의 영역입니다.</li>
+                    </ul>
+                </li>
+                <li>단점: <ul>
+                        <li>윈도우랑 달라서 저항감이 있는 게 일반적입니다.</li>
+                        <li>일반적으로 접근할 수 있는 최고 권한이 이론적으로 최고 권한입니다.</li>
+                        <li>일부 게임이나 프로그램은 켜지지도 않습니다.</li>
+                        <li>업데이트를 받는 것 자체가 어색할 수 있습니다.</li>
+                    </ul>
+                </li>
+            </ul>
+        </QnaComponent>
         <QnaComponent title="한국 업무 3신기는 어떻게 하고 계신가요?" tag="faq">
             한국 업무 3신기라고 하면 주로 카카오톡, MS 오피스, 아래아한글을 가리키는데...
             <ul>
@@ -27,11 +56,15 @@ import QnaComponent from '../components/QnaComponent.vue';
             </ul>
             다른 프로그램이 궁금하시다면 질문 주세요!
         </QnaComponent>
-        <QnaComponent title="온라인 뱅킹은 어떻게 하고 계신가요?" tag="faq">
-            NVIDIA 그래픽카드를 쓰면 사실상 못 하는 것도 있고,
-            소스코드와 바이너리 둘 다 소실에 가까운 UNIX 라이브러리를 공수해 깔던 해야 하는
-            그런 보안 취약점을 깔 수는 없잖아요?<br>
-            그냥 모바일 뱅킹 쓰고 있습니다.
+        <QnaComponent title="온라인 뱅킹은 어떻게 하고 계신가요?" tag="faq, banking, obsolete">
+            <del>NVIDIA 그래픽카드를 쓰면 사실상 못 하는 것도 있고,
+                소스코드와 바이너리 둘 다 소실에 가까운 UNIX 라이브러리를 공수해 깔던 해야 하는
+                그런 보안 취약점을 깔 수는 없잖아요?</del><br>
+            그냥 모바일 뱅킹 쓰고 있습니다.<br><br>
+            취소선 부분은 바로 아래에 보충 설명하고 있습니다.
+        </QnaComponent>
+        <QnaComponent title="리눅스용 '보안' 프로그램을 적용하는 사례가 많아지고 있는데?" tag="faq, banking">
+            저도 확인했고 잘 설치되고 의존성 문제도 없는 거 봤는데, 그냥 꼭 필요하면 윈도우 켤게요...
         </QnaComponent>
         <QnaComponent title="우분투 쓰면 안 됨?" tag="distro">
             Ubuntu는 캐노니컬이라는 곳에서 배포하고 있는 리눅스 배포판인데요,<br>
@@ -93,6 +126,14 @@ import QnaComponent from '../components/QnaComponent.vue';
         border-radius: 6px;
         padding: 0.1rem 0.3rem;
         background-color: #88888844;
+    }
+
+    & a {
+        color: var(--base-dark);
+    }
+
+    & del {
+        color: gray;
     }
 }
 </style>

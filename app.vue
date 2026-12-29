@@ -32,9 +32,11 @@ onMounted(() => {
     --background: light-dark(white, #333333);
     --text: light-dark(black, #e7e7e7);
     --base-color: #ffb6b6;
+    --base-dark: #b45252;
     --base-color-sega: #0060a8;
     --base-color-konami: #e60012;
-    --accent: light-dark(var(--base-color), #b45252);
+    --accent: light-dark(var(--base-color), var(--base-dark));
+    --accent-reverse: light-dark(var(--base-dark), var(--base-color));
     --font-main: 'Pretendard Variable', sans-serif;
     --font-monospace: 'KNPS Kkomi Pen Mono', monospace;
     --header-height: 4em;
