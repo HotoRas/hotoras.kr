@@ -3,7 +3,7 @@
     <nav class="navbar md:navbar-expand fixed-top" data-bs-theme=light>
         <div class="container-fluid">
             <NuxtLink class="navbar-brand" to="/" title="hotoras.kr">
-                <img src="/logo.png" alt="hotoras icon version 4" width=30 class="d-inline-block align-text-top">HotoRas
+                <img src="/logo.png" alt="hotoras icon version 4" width=30 class="d-inline-block align-text-top"> HotoRas
             </NuxtLink>
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navi">
@@ -70,9 +70,14 @@ a:active {
     transition: all 0.5s ease-in-out;
 }
 
-a:hover {
+a:hover,
+NuxtLink:active {
     text-decoration: underline;
     transform: translateX();
+}
+
+.navbar-brand {
+    color: black;
 }
 
 li {
