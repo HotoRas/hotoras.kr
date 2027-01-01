@@ -22,6 +22,7 @@ onMounted(() => {
 <style>
 :root {
     --background: light-dark(white, #333333);
+    --background-dark: light-dark(#eee, #555);
     --text: light-dark(black, #e7e7e7);
     --base-color: #ffb6b6;
     --base-color-sega: #0060a8;
@@ -52,7 +53,7 @@ onMounted(() => {
     margin-left: 20px;
     margin-right: 20px;
     margin-top: calc(var(--header-height) + 10px);
-    margin-bottom: 50px;
+    margin-bottom: 100px;
 }
 
 @media (max-width: 1100px) {
@@ -79,14 +80,42 @@ h6 {
     font-weight: 500;
 }
 
+h3,
+h4 {
+    margin-top: 12px;
+}
+
+h5,
+h6 {
+    margin-top: 8px;
+}
+
 body {
     font-family: var(--font-main);
     font-weight: 400;
 }
 
-.source,
+blockquote {
+    border-left: gray 0.4rem solid;
+    padding-left: 0.6rem;
+}
+
+blockquote>cite {
+    font-size: 0.9rem;
+    color: grey;
+}
+
+pre,
 code {
     font-family: var(--font-monospace);
     font-weight: 400;
+}
+
+pre {
+    margin: 0 12px;
+    border: grey 2px solid;
+    border-radius: 12px;
+    padding: 12px;
+    background-color: var(--background-dark)
 }
 </style>

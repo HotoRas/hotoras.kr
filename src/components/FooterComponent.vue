@@ -10,12 +10,19 @@ footer.footer {
     padding: 10px;
     padding-left: 30px;
     font-size: 0.8em;
+    min-width: 500px;
+    overflow: scroll;
 
     z-index: 10;
     position: fixed;
     bottom: 0;
     left: 0;
     right: 0;
-    background: #ffc6c693;
+    background: #ffc6c6ee;
+    color: black;
+
+    & code {
+        color: #333;
+    }
 }
 </style>
