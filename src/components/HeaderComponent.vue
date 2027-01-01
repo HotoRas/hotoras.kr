@@ -36,6 +36,8 @@
                                     Music Games</NuxtLink>
                                 <NuxtLink class="menu-item" to="/linuxInKorea" title="Using Linux in Korea">
                                     Using Linux in Korea</NuxtLink>
+                                <NuxtLink class="menu-item" to="/keepandroidopen" title="Keep Android Open">Keep Android
+                                    Open</NuxtLink>
                             </div>
                         </li>
                         <li class="nav-item">

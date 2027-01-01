@@ -20,16 +20,26 @@ onMounted(() => {
 </template>
 
 <style>
+@font-face {
+    font-family: 'KNPS Kkomi Pen Mono';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('https://cdn.jsdelivr.net/gh/dj-lumiere/kkomi-pen-mono@v1.2.1/fonts/woff2/KNPSKkomiPenMono-Regular.woff2') format('woff2');
+}
+
 :root {
     --background: light-dark(white, #333333);
     --background-dark: light-dark(#eee, #555);
     --text: light-dark(black, #e7e7e7);
     --base-color: #ffb6b6;
+    --base-dark: #b45252;
     --base-color-sega: #0060a8;
     --base-color-konami: #e60012;
-    --accent: light-dark(var(--base-color), #b45252);
+    --accent: light-dark(var(--base-color), var(--base-dark));
+    --accent-reverse: light-dark(var(--base-dark), var(--base-color));
     --font-main: 'Pretendard Variable', sans-serif;
-    --font-monospace: 'SarasaMonoCL-Regular', monospace;
+    --font-monospace: 'KNPS Kkomi Pen Mono', monospace;
     --header-height: 4em;
 }
 
@@ -117,5 +127,8 @@ pre {
     border-radius: 12px;
     padding: 12px;
     background-color: var(--background-dark)
+}
+a {
+    color: var(--base-dark);
 }
 </style>
