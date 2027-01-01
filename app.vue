@@ -128,6 +128,7 @@ pre {
     padding: 12px;
     background-color: var(--background-dark)
 }
+
 a {
     color: var(--base-dark);
 }
