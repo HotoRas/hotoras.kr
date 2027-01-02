@@ -3,7 +3,8 @@
     <nav class="navbar md:navbar-expand fixed-top" data-bs-theme=light>
         <div class="container-fluid">
             <NuxtLink class="navbar-brand" to="/" title="hotoras.kr">
-                <img src="/logo.png" alt="hotoras icon version 4" width=30 class="d-inline-block align-text-top"> HotoRas
+                <img src="/logo.png" alt="hotoras icon version 4" width=30 class="d-inline-block align-text-top">
+                HotoRas
             </NuxtLink>
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navi">
@@ -36,6 +37,8 @@
                                     Music Games</NuxtLink>
                                 <NuxtLink class="menu-item" to="/linuxInKorea" title="Using Linux in Korea">
                                     Using Linux in Korea</NuxtLink>
+                                <a class=menu-item href="https://howto-linux.hotoras.kr"
+                                    title="Linux에 대하여 | hotoras.kr">How To Linux</a>
                                 <NuxtLink class="menu-item" to="/keepandroidopen" title="Keep Android Open">Keep Android
                                     Open</NuxtLink>
                             </div>
